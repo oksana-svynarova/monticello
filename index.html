@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Monticello</title>
+  <link rel="shortcut icon" href="./assets/img/favicon.svg" type="image/svg">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+     integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+     crossorigin=""/>
+  <link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.0/dist/fancybox/fancybox.css"
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/main.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container flex-container">
+      <div class="logo">
+        <a href="#" class="logo__link">
+          <img src="./assets/img/Logo.svg" alt="Monticello" class="logo__img">
+        </a>
+      </div>
+      <nav class="nav">
+        <ul class="menu flex-container" id="menu">
+          <li class="menu__item">
+            <a href="№" class="menu__link active">ABOUT US</a>
+          </li>
+          <li class="menu__item">
+            <a href="#projects" class="menu__link">PROJECTS</a>
+          </li>
+          <li class="menu__item">
+            <a href="#news" class="menu__link">NEWS</a>
+          </li>
+          <li class="menu__item">
+            <a href="#contacts" class="menu__link">CONTACT</a>
+          </li>
+        </ul>
+        <button class="burger" id="burger-button"></button>
+      </nav>
+      <ul class="socials flex-container">
+        <li class="socials__item">
+          <a href="#" class="socials__link flex-container">
+            <svg class="socials__icon" width="40" height="40">
+              <use href="./assets/sprite/sprite.svg#facebook"></use>
+            </svg>
+          </a>
+        </li>
+        <li class="socials__item">
+          <a href="#" class="socials__link flex-container">
+            <svg class="socials__icon" width="40" height="40">
+              <use href="./assets/sprite/sprite.svg#twitter"></use>
+            </svg>
+          </a>
+        </li>
+        <li class="socials__item">
+          <a href="#" class="socials__link flex-container">
+            <svg class="socials__icon" width="40" height="40">
+              <use href="./assets/sprite/sprite.svg#instagram"></use>
+            </svg>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </header>
+  <section class="section hero-section" id="heroSection">
+    <div class="container flex-container">
+      <ul class="slider">
+        <li class="slider__item active">
+          <h2 class="title hero-section__title">
+            SIMPLE & MODERN
+          </h2>
+          <h5 class="subtitle hero-section__subtitle">
+            WE MAKE THE WORLD BEAUTIFUL EVERYDAY
+          </h5>
+        </li>
+        <li class="slider__item">
+          <h2 class="title hero-section__title">
+            INSPIRED BY DESIGN
+          </h2>
+          <h5 class="subtitle hero-section__subtitle">
+            CREATING SPACES THAT MATTER
+          </h5>
+        </li>
+        <li class="slider__item">
+          <h2 class="title hero-section__title">
+            ELEGANCE IN SIMPLICITY
+          </h2>
+          <h5 class="subtitle hero-section__subtitle">
+            BEAUTY SHAPED FOR TODAY
+          </h5>
+        </li>
+        <li class="slider__item">
+          <h2 class="title hero-section__title">
+            PURE & TIMELESS
+          </h2>
+          <h5 class="subtitle hero-section__subtitle">
+            TRANSFORMING EVERY MOMENT
+          </h5>
+        </li>
+        <li class="slider__item">
+          <h2 class="title hero-section__title">
+            SHAPING DREAMS
+          </h2>
+          <h5 class="subtitle hero-section__subtitle">
+            DESIGN THAT INSPIRES LIFE
+          </h5>
+        </li>
+      </ul>
+      <a href="#projects" class="arrow-down">
+        <svg class="arrow-down__icon" width="42" height="40">
+          <use href="./assets/sprite/sprite.svg#arrow-down"></use>
+        </svg>
+      </a>
+    </div>
+    <div class="slider__dots flex-container">
+      <button class="dot slider-dot active" data-attr="0" onclick="switchSlide(this)"></button>
+      <button class="dot slider-dot" data-attr="1" onclick="switchSlide(this)"></button>
+      <button class="dot slider-dot" data-attr="2" onclick="switchSlide(this)"></button>
+      <button class="dot slider-dot" data-attr="3" onclick="switchSlide(this)"></button>
+      <button class="dot slider-dot" data-attr="4" onclick="switchSlide(this)"></button>
+    </div>
+  </section>
+  <main class="main">
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <h3 class="title section__title">WHAT WE DO</h3>
+        <article class="article">
+          <div class="article__img">
+            <img src="./assets/img/trade-center.webp" alt="Trade center" class="img animate-img">
+          </div>
+          <div class="article__content">
+            <h5 class="subtitle article__subtitle">ONE WORLD</h5>
+            <h4 class="title article__title">TRADE CENTER</h4>
+            <p class="article__text">
+              Increasing prosperity in our lives can be accomplished
+              by having the right frame of mind.
+              The truth is, our thoughts are very powerful.
+            </p>
+            <button class="btn article__btn open-modal" data-modal="1">MORE DETAILS</button>
+            <p class="article__location">
+              <svg class="location__icon" width="9" height="14">
+                <use href="./assets/sprite/sprite.svg#location"></use>
+              </svg>
+              New York City, United States - 1776 feet</p>
+          </div>
+        </article>
+        <article class="article">
+          <div class="article__content">
+            <h5 class="subtitle article__subtitle">INTERNATIONAL</h5>
+            <h4 class="title article__title">COMMERCE CENTRE</h4>
+            <p class="article__text">
+              Successful businesses have many things in common,
+              today we’ll look at the big ‘R’ of recognition
+              and how a digital advertising network may help.
+            </p>
+            <button class="btn article__btn open-modal" data-modal="2">MORE DETAILS</button>
+            <p class="article__location">
+              <svg class="location__icon" width="9" height="14">
+                <use href="./assets/sprite/sprite.svg#location"></use>
+              </svg>
+              Hong Kong - 1588 feet</p>
+          </div>
+          <div class="article__img">
+            <img src="./assets/img/commerce-centre.webp" alt="Commerce centre" class="img animate-img">
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="section news-section" id="news">
+      <div class="container">
+        <h3 class="title section__title">LATEST NEWS</h3>
+        <div class="carousel flex-container">
+          <button class="carousel__btn btn-prev">
+            <svg class="btn-prev__icon" width="40" height="40">
+              <use href="./assets/sprite/sprite.svg#arrow-left"></use>
+            </svg>
+          </button>
+          <div class="carousel__wrapper">
+            <ul class="carousel__cards">
+              <li class="card">
+                <img src="./assets/img/card-img-1.webp" alt="Building" class="img card__img">
+                <div class="card__content">
+                  <h4 class="title card__title">
+                    EXPERIENCE THE VIBRANT LIFE OF THE CITY.
+                  </h4>
+                  <p class="card__text">
+                    From dazzling lights to bustling streets, discover urban adventures...
+                  </p>
+                  <div class="author flex-container">
+                    <img src="./assets/img/photo-1.webp" alt="Photo" class="author__pic">
+                    <h6 class="title author__title">
+                      EMILY SMITH
+                      <span class="author__date">02 Jul 2022</span>
+                    </h6>
+                  </div>
+                </div>
+              </li>
+              <li class="card">
+                <img src="./assets/img/card-img-2.webp" alt="Building" class="img card__img">
+                <div class="card__content">
+                  <h4 class="title card__title">
+                    DISCOVER THE SERENE BEAUTY OF NATURE.
+                  </h4>
+                  <p class="card__text">
+                    Explore hidden trails and breathtaking views that will inspire your soul...
+                  </p>
+                  <div class="author flex-container">
+                    <img src="./assets/img/photo-2.webp" alt="Photo" class="author__pic">
+                    <h6 class="title author__title">
+                      JOHN DOE
+                      <span class="author__date">15 Mar 2021</span>
+                    </h6>
+                  </div>
+                </div>
+              </li>
+              <li class="card">
+                <img src="./assets/img/card-img-3.webp" alt="Building" class="img card__img">
+                <div class="card__content">
+                  <h4 class="title card__title">
+                    SEE THE UNMATCHED BEAUTY OF THE GREAT.
+                  </h4>
+                  <p class="card__text">
+                    Free directories: directories are perfect
+                    for customers that are searching for...
+                  </p>
+                  <div class="author flex-container">
+                    <img src="./assets/img/photo-3.jpg" alt="Photo" class="author__pic">
+                    <h6 class="title author__title">
+                      ALJA BRUN
+                      <span class="author__date">20 Jan 2020</span>
+                    </h6>
+                  </div>
+                </div>
+              </li>
+              <li class="card">
+                <img src="./assets/img/card-img-4.webp" alt="Building" class="img card__img">
+                <div class="card__content">
+                  <h4 class="title card__title">
+                    EFFECTIVE ADVERTISING POINTERS.
+                  </h4>
+                  <p class="card__text">
+                    Having a home based business is a wonderful asset to your life...
+                  </p>
+                  <div class="author flex-container">
+                    <img src="./assets/img/photo-4.jpg" alt="Photo" class="author__pic">
+                    <h6 class="title author__title">
+                      DOMINIC FREEMAN
+                      <span class="author__date">13 Dec 2019</span>
+                    </h6>
+                  </div>
+                </div>
+              </li>
+              <li class="card">
+                <img src="./assets/img/card-img-5.webp" alt="Building" class="img card__img">
+                <div class="card__content">
+                  <h4 class="title card__title">
+                    HYPNOTIZE YOURSELF INTO THE GHOST.
+                  </h4>
+                  <p class="card__text">
+                    There are many things that are important to catalog design...
+                  </p>
+                  <div class="author flex-container">
+                    <img src="./assets/img/photo-5.jpg" alt="Photo" class="author__pic">
+                    <h6 class="title author__title">
+                      ALICE WARD
+                      <span class="author__date">30 Nov 2019</span>
+                    </h6>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </div>
+          <button class="carousel__btn btn-next">
+            <svg class="btn-next__icon" width="40" height="40">
+              <use href="./assets/sprite/sprite.svg#arrow-right"></use>
+            </svg>
+          </button>
+        </div>
+        <div class="carousel__dots flex-container">
+          <button class="dot carousel-dot" data-attr="0" onclick="switchCard(this)"></button>
+          <button class="dot carousel-dot active" data-attr="1" onclick="switchCard(this)"></button>
+          <button class="dot carousel-dot" data-attr="2" onclick="switchCard(this)"></button>
+          <button class="dot carousel-dot" data-attr="3" onclick="switchCard(this)"></button>
+          <button class="dot carousel-dot" data-attr="4" onclick="switchCard(this)"></button>
+        </div>
+      </div>
+    </section>
+    <section class="section gallery-section" id="gallery">
+      <div class="container">
+        <h3 class="title section__title">GALLERY</h3>
+        <div class="gallery grid-container">
+          <div class="gallery__item col-2 row-2">
+            <a href="./assets/img/gallery-img-1.webp" data-fancybox="gallery">
+              <img src="./assets/img/gallery-img-1.webp" alt="Image" class="img gallery__img">
+            </a>
+            <button  class="gallery__zoom-btn">
+              <svg class="zoom-btn__icon" width="70" height="70">
+                <use href="./assets/sprite/sprite.svg#zoom-in"></use>
+              </svg>
+            </button>
+          </div>
+          <div class="gallery__item">
+            <a href="./assets/img/gallery-img-2.webp" data-fancybox="gallery">
+              <img src="./assets/img/gallery-img-2.webp" alt="Image" class="img gallery__img">
+            </a>
+            <button  class="gallery__zoom-btn">
+              <svg class="zoom-btn__icon" width="70" height="70">
+                <use href="./assets/sprite/sprite.svg#zoom-in"></use>
+              </svg>
+            </button>
+          </div>
+          <div class="gallery__item">
+            <a href="./assets/img/gallery-img-3.webp" data-fancybox="gallery">
+              <img src="./assets/img/gallery-img-3.webp" alt="Image" class="img gallery__img">
+            </a>
+            <button  class="gallery__zoom-btn">
+              <svg class="zoom-btn__icon" width="70" height="70">
+                <use href="./assets/sprite/sprite.svg#zoom-in"></use>
+              </svg>
+            </button>
+          </div>
+          <div class="gallery__item">
+            <a href="./assets/img/gallery-img-4.webp" data-fancybox="gallery">
+              <img src="./assets/img/gallery-img-4.webp" alt="Image" class="img gallery__img">
+            </a>
+            <button  class="gallery__zoom-btn">
+              <svg class="zoom-btn__icon" width="70" height="70">
+                <use href="./assets/sprite/sprite.svg#zoom-in"></use>
+              </svg>
+            </button>
+          </div>
+          <div class="gallery__item">
+            <a href="./assets/img/gallery-img-5.webp" data-fancybox="gallery">
+              <img src="./assets/img/gallery-img-5.webp" alt="Image" class="img gallery__img">
+            </a>
+            <button  class="gallery__zoom-btn">
+              <svg class="zoom-btn__icon" width="70" height="70">
+                <use href="./assets/sprite/sprite.svg#zoom-in"></use>
+              </svg>
+            </button>
+          </div>
+        </div>
+        <div class="gallery grid-container" id="moreGallery">
+          <div class="gallery__item">
+            <a href="./assets/img/gallery-img-8.jpg" data-fancybox="gallery">
+              <img src="./assets/img/gallery-img-8.jpg" alt="Image" class="img gallery__img">
+            </a>
+            <button  class="gallery__zoom-btn">
+              <svg class="zoom-btn__icon" width="70" height="70">
+                <use href="./assets/sprite/sprite.svg#zoom-in"></use>
+              </svg>
+            </button>
+          </div>
+          <div class="gallery__item">
+            <a href="./assets/img/gallery-img-7.jpg" data-fancybox="gallery">
+              <img src="./assets/img/gallery-img-7.jpg" alt="Image" class="img gallery__img">
+            </a>
+            <button  class="gallery__zoom-btn">
+              <svg class="zoom-btn__icon" width="70" height="70">
+                <use href="./assets/sprite/sprite.svg#zoom-in"></use>
+              </svg>
+            </button>
+          </div>
+          <div class="gallery__item row-2 col-2">
+            <a href="./assets/img/gallery-img-10.jpg" data-fancybox="gallery">
+              <img src="./assets/img/gallery-img-10.jpg" alt="Image" class="img gallery__img">
+            </a>
+            <button  class="gallery__zoom-btn">
+              <svg class="zoom-btn__icon" width="70" height="70">
+                <use href="./assets/sprite/sprite.svg#zoom-in"></use>
+              </svg>
+            </button>
+          </div>
+          <div class="gallery__item">
+            <a href="./assets/img/gallery-img-9.jpg" data-fancybox="gallery">
+              <img src="./assets/img/gallery-img-9.jpg" alt="Image" class="img gallery__img">
+            </a>
+            <button  class="gallery__zoom-btn">
+              <svg class="zoom-btn__icon" width="70" height="70">
+                <use href="./assets/sprite/sprite.svg#zoom-in"></use>
+              </svg>
+            </button>
+          </div>
+          <div class="gallery__item">
+            <a href="./assets/img/gallery-img-6.jpg" data-fancybox="gallery">
+              <img src="./assets/img/gallery-img-6.jpg" alt="Image" class="img gallery__img">
+            </a>
+            <button  class="gallery__zoom-btn">
+              <svg class="zoom-btn__icon" width="70" height="70">
+                <use href="./assets/sprite/sprite.svg#zoom-in"></use>
+              </svg>
+            </button>
+          </div>
+        </div>
+        <button class="btn" id="galleryBtn">SEE MORE</button>
+      </div>
+    </section>
+    <section class="section contacts-section" id="contacts">
+      <div id="map">
+      </div>
+      <div class="contacts">
+        <div class="container">
+          <h3 class="title section__title">GET IN TOUCH</h3>
+          <div class="flex-container">
+            <ul class="contacts__list">
+              <li class="contacts__item">
+                <svg class="contacts__icon" width="11" height="17">
+                  <use href="./assets/sprite/sprite.svg#location"></use>
+                </svg>
+                91 Nolan Extensions Suite 670
+              </li>
+              <li class="contacts__item">
+                <svg class="contacts__icon" width="15" height="15">
+                  <use href="./assets/sprite/sprite.svg#phone"></use>
+                </svg>
+                +001 356-868-2454
+              </li>
+              <li class="contacts__item">
+                <svg class="contacts__icon" width="16" height="13">
+                  <use href="./assets/sprite/sprite.svg#mail"></use>
+                </svg>
+                montichello@service.com
+              </li>
+              <li class="contacts__item">
+                <svg class="contacts__icon" width="16" height="17">
+                  <use href="./assets/sprite/sprite.svg#clock"></use>
+                </svg>
+                From 07:05AM to 19:30PM
+              </li>
+            </ul>
+            <form action="#" class="contacts__form">
+              <input type="text" class="input" placeholder="Mollie Medina" name="userName" required>
+              <input type="email" class="input" placeholder="Email" name="userEmail" required>
+              <button class="btn">SUBMIT</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container">
+      <div class="flex-container">
+        <div class="logo">
+          <a href="#" class="logo__link">
+            <img src="./assets/img/Logo.svg" alt="Monticello" class="logo-img">
+          </a>
+        </div>
+        <ul class="socials flex-container">
+          <li class="socials__item">
+            <a href="#" class="socials__link flex-container">
+              <svg class="socials__icon" width="40" height="40">
+                <use href="./assets/sprite/sprite.svg#facebook"></use>
+              </svg>
+            </a>
+          </li>
+          <li class="socials__item">
+            <a href="#" class="socials__link flex-container">
+              <svg class="socials__icon" width="40" height="40">
+                <use href="./assets/sprite/sprite.svg#twitter"></use>
+              </svg>
+            </a>
+          </li>
+          <li class="socials__item">
+            <a href="#" class="socials__link flex-container">
+              <svg class="socials__icon" width="40" height="40">
+                <use href="./assets/sprite/sprite.svg#instagram"></use>
+              </svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+      <p class="footer__text">
+        Copyrights © 2020 Montichello
+      </p>
+    </div>
+  </footer>
+  <div class="modal" id="modal">
+    <div class="modal__inner">
+      <button class="btn" id="closeModal">Close</button>
+    </div>
+  </div>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+     integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+     crossorigin="">
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.0/dist/fancybox/fancybox.umd.js"></script>
+  <script src="./js/map.js"></script>
+  <script src="./js/main.js"></script>
+</body>
+</html>
