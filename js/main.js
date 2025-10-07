@@ -31,35 +31,39 @@ menuBtn.addEventListener('click', () => {
 // hero slider -------------------
 
 let counter = 0;
+let slideInterval;
 
 function slideNext() {
   slides[counter].style.animation = 'nextSlide1 0.7s ease-in forwards';
+
   if (counter >= slides.length - 1) {
     counter = 0;
   } else {
     counter++;
   }
+
   slides[counter].style.animation = 'nextSlide2 0.7s ease-in forwards';
   sliderIndicators();
 }
 
 function autoSliding() {
-  slideInterval = setInterval(() => {
-    slideNext();
+  if (!slideInterval) {
+    slideInterval = setInterval(slideNext, 5000);
+  }
     sliderIndicators();
-  }, 5000);
 }
 
 function stopSliding() {
   clearInterval(slideInterval);
+  slideInterval = null;
 }
 
 autoSliding();
 
-slider.addEventListener('mouseover', stopSliding);
-slider.addEventListener('mouseout', autoSliding);
-dotsContainer.addEventListener('mouseover', stopSliding);
-dotsContainer.addEventListener('mouseout', autoSliding);
+slider.addEventListener('mouseenter', stopSliding);
+slider.addEventListener('mouseleave', autoSliding);
+dotsContainer.addEventListener('mouseenter', stopSliding);
+dotsContainer.addEventListener('mouseleave', autoSliding);
 
 function sliderIndicators() {
   for(i = 0; i < sliderDots.length; i++) {
